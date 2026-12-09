@@ -1,20 +1,20 @@
 {
-  "name": "saspy",
-  "package": "saspy",
-  "version": "1.0.0",
-  "title": "مكتبة saspy — مكتبة saspy للغة APL للغة APL",
-  "description": "مكتبة saspy للغة APL. كلمات عربية للغة APL تلف حزمة saspy.",
-  "entry": "saspy_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "saspy"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "saspy"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-saspy"
+ "name": "saspy",
+ "package": "saspy",
+ "version": "1.0.0",
+ "title": "مكتبة saspy للغة APL",
+ "description": "مكتبة saspy للغة APL. كلمات عربية للغة APL تلف حزمة saspy.",
+ "entry": "saspy_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "saspy"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "saspy"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-saspy"
 }
